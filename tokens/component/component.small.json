@@ -1,0 +1,113 @@
+{
+  "container": {
+    "columns": {
+      "$type": "number",
+      "$value": 2,
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:162:1819",
+          "collection": "Tier 3 | portfolio-grid",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
+    },
+    "default-width": {
+      "$type": "dimension",
+      "$value": {
+        "value": 375,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:162:1820",
+          "collection": "Tier 3 | portfolio-grid",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
+    },
+    "gap-x": {
+      "$type": "dimension",
+      "$value": "{spacing.gap.lg}",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:162:1818",
+          "collection": "Tier 3 | portfolio-grid",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
+    },
+    "gap-y": {
+      "$type": "dimension",
+      "$value": "{spacing.gap.lg}",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:162:1817",
+          "collection": "Tier 3 | portfolio-grid",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
+    },
+    "max-width": {
+      "$type": "dimension",
+      "$value": {
+        "value": 560,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:162:1821",
+          "collection": "Tier 3 | portfolio-grid",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
+    },
+    "min-width": {
+      "$type": "dimension",
+      "$value": {
+        "value": 320,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:162:1822",
+          "collection": "Tier 3 | portfolio-grid",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
+    }
+  },
+  "section": {
+    "padding": {
+      "$type": "dimension",
+      "$value": "{spacing.padding.lg}",
+      "$extensions": {
+        "com.figma": {
+          "variableId": "VariableID:162:1851",
+          "collection": "Tier 3 | portfolio-grid",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
+    }
+  }
+}
