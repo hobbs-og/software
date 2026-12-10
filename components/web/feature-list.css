@@ -83,7 +83,7 @@
   }
 
   .feature-list__list > .feature-row:nth-child(odd of .feature-row) .hyperlink--cta {
-    margin-inline-start: calc(50% + var(--container-gutter) / 2);
+    margin-inline-start: calc(50% + var(--container-gap-x) / 2);
   }
 
   .feature-list__list > .feature-row:nth-child(1 of .feature-row) { grid-row: 1 / span 3; }
