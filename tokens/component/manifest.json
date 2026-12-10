@@ -2,12 +2,30 @@
   "exporterVersion": 3,
   "collections": [
     {
-      "name": "Tier 3 | components",
+      "name": "Tier 3 | portfolio components",
       "tier": "component",
       "modes": [
         {
           "name": "baseline",
           "file": "tokens/component/component.json"
+        }
+      ]
+    },
+    {
+      "name": "Tier 3 | portfolio-grid",
+      "tier": "component",
+      "modes": [
+        {
+          "name": "default",
+          "file": "tokens/component/component.default.json"
+        },
+        {
+          "name": "medium",
+          "file": "tokens/component/component.medium.json"
+        },
+        {
+          "name": "small",
+          "file": "tokens/component/component.small.json"
         }
       ]
     }
