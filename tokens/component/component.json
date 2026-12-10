@@ -1795,7 +1795,7 @@
     "typography": {
       "font-family": {
         "$type": "fontFamily",
-        "$value": "{typography.font-family.base}",
+        "$value": "{typography.label-sm.font-family}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:10:41",
@@ -1808,7 +1808,7 @@
       },
       "font-size": {
         "$type": "dimension",
-        "$value": "{typography.font-size.14}",
+        "$value": "{typography.label-sm.font-size}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:10:44",
@@ -1819,7 +1819,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{typography.font-weight.500}",
+        "$value": "{typography.label-sm.font-weight}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:10:42",
@@ -1841,7 +1841,7 @@
       },
       "line-height": {
         "$type": "dimension",
-        "$value": "{typography.line-height.20}",
+        "$value": "{typography.label-sm.line-height}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:10:45",
@@ -1870,7 +1870,7 @@
       "radius": {
         "default": {
           "$type": "dimension",
-          "$value": "{border.radius.round}",
+          "$value": "{border.radius.xxsm}",
           "$extensions": {
             "com.figma": {
               "variableId": "VariableID:61:536",
@@ -1903,7 +1903,7 @@
         "background": {
           "default": {
             "$type": "color",
-            "$value": "{color.background.default}",
+            "$value": "{color.background.subtle}",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:61:494",
@@ -1919,7 +1919,7 @@
         "border": {
           "default": {
             "$type": "color",
-            "$value": "{color.border.strong}",
+            "$value": "{color.border.default}",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:61:495",
@@ -1934,7 +1934,7 @@
         "content": {
           "default": {
             "$type": "color",
-            "$value": "{color.content.emphasized}",
+            "$value": "{color.content.default}",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:61:531",
@@ -2212,7 +2212,7 @@
         },
         "padding-y": {
           "$type": "dimension",
-          "$value": "{spacing.padding.xxsm}",
+          "$value": "{spacing.padding.xsm}",
           "$extensions": {
             "com.figma": {
               "variableId": "VariableID:61:489",
@@ -2685,6 +2685,20 @@
       }
     }
   },
+  "default": {
+    "$type": "color",
+    "$value": "{color.content.headline-brand}",
+    "$extensions": {
+      "com.figma": {
+        "variableId": "VariableID:409:278",
+        "collection": "Tier 3 | components",
+        "scopes": [
+          "SHAPE_FILL",
+          "TEXT_FILL"
+        ]
+      }
+    }
+  },
   "feature-list": {
     "spacing": {
       "gap": {
@@ -2763,15 +2777,157 @@
     }
   },
   "feature-row": {
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.border.subtle}",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:409:351",
+            "collection": "Tier 3 | components",
+            "scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        }
+      },
+      "width": {
+        "default": {
+          "$type": "dimension",
+          "$value": "{border.width.default}",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:409:352",
+              "collection": "Tier 3 | components",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            }
+          }
+        }
+      }
+    },
     "color": {
-      "bullet": {
-        "background": {
-          "default": {
+      "background": {
+        "brand": {
+          "$type": "color",
+          "$value": "{color.background.brand}",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:409:339",
+              "collection": "Tier 3 | components",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        },
+        "default": {
+          "$type": "color",
+          "$value": "{color.background.default}",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:409:337",
+              "collection": "Tier 3 | components",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        },
+        "figure": {
+          "brand": {
             "$type": "color",
-            "$value": "{color.background.brand}",
+            "$value": "{color.content.headline-brand}",
             "$extensions": {
               "com.figma": {
-                "variableId": "VariableID:279:18",
+                "variableId": "VariableID:409:284",
+                "collection": "Tier 3 | components",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "default": {
+            "$type": "color",
+            "$value": "{color.background.default}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:409:342",
+                "collection": "Tier 3 | components",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": "{color.background.subtle}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:409:344",
+                "collection": "Tier 3 | components",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "knockout": {
+            "$type": "color",
+            "$value": "{color.background.knockout}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:409:340",
+                "collection": "Tier 3 | components",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "secondary": {
+            "$type": "color",
+            "$value": "{color.content.brand-secondary}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:409:279",
+                "collection": "Tier 3 | components",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "subtle": {
+            "$type": "color",
+            "$value": "{color.background.subtle}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:409:343",
+                "collection": "Tier 3 | components",
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ]
+              }
+            }
+          },
+          "tertiary": {
+            "$type": "color",
+            "$value": "{color.background.utility.warning}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:409:280",
                 "collection": "Tier 3 | components",
                 "scopes": [
                   "FRAME_FILL",
@@ -2780,118 +2936,53 @@
               }
             }
           }
-        }
-      },
-      "detail": {
-        "content": {
-          "default": {
-            "$type": "color",
-            "$value": "{color.content.default}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:279:12",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "SHAPE_FILL",
-                  "TEXT_FILL"
-                ]
-              }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": "{color.background.subtle}",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:409:341",
+              "collection": "Tier 3 | components",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        },
+        "subtle": {
+          "$type": "color",
+          "$value": "{color.background.subtle}",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:409:338",
+              "collection": "Tier 3 | components",
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
             }
           }
         }
       },
-      "lead": {
-        "content": {
-          "default": {
-            "$type": "color",
-            "$value": "{color.content.subtitle}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:279:11",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "SHAPE_FILL",
-                  "TEXT_FILL"
-                ]
-              }
+      "border": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.border.subtle}",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:409:350",
+              "collection": "Tier 3 | components",
+              "scopes": [
+                "STROKE_COLOR"
+              ]
             }
           }
         }
       },
-      "meta": {
-        "content": {
-          "default": {
-            "$type": "color",
-            "$value": "{color.content.subtle}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:279:2",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "SHAPE_FILL",
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "number": {
-        "content": {
-          "default": {
-            "$type": "color",
-            "$value": "{color.content.eyebrow}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:279:4",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "SHAPE_FILL",
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "spec-label": {
-        "content": {
-          "default": {
-            "$type": "color",
-            "$value": "{color.content.subtle}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:279:13",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "SHAPE_FILL",
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "spec": {
-        "content": {
-          "default": {
-            "$type": "color",
-            "$value": "{color.content.emphasized}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:279:14",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "SHAPE_FILL",
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "title": {
-        "content": {
+      "content": {
+        "headline": {
           "default": {
             "$type": "color",
             "$value": "{color.content.headline}",
@@ -2900,7 +2991,6 @@
                 "variableId": "VariableID:279:5",
                 "collection": "Tier 3 | components",
                 "scopes": [
-                  "SHAPE_FILL",
                   "TEXT_FILL"
                 ]
               }
@@ -2914,7 +3004,49 @@
                 "variableId": "VariableID:279:6",
                 "collection": "Tier 3 | components",
                 "scopes": [
-                  "SHAPE_FILL",
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "lead": {
+          "default": {
+            "$type": "color",
+            "$value": "{color.content.subtitle}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:279:11",
+                "collection": "Tier 3 | components",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "meta": {
+          "primary": {
+            "$type": "color",
+            "$value": "{color.background.brand}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:279:2",
+                "collection": "Tier 3 | components",
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "tags": {
+            "$type": "color",
+            "$value": "{color.content.headline}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:443:101",
+                "collection": "Tier 3 | components",
+                "scopes": [
                   "TEXT_FILL"
                 ]
               }
@@ -2924,63 +3056,6 @@
       }
     },
     "spacing": {
-      "body": {
-        "gap": {
-          "$type": "dimension",
-          "$value": "{spacing.gap.lg}",
-          "$extensions": {
-            "com.figma": {
-              "variableId": "VariableID:279:24",
-              "collection": "Tier 3 | components",
-              "scopes": [
-                "GAP"
-              ]
-            }
-          }
-        },
-        "padding-y": {
-          "$type": "dimension",
-          "$value": "{spacing.padding.lg}",
-          "$extensions": {
-            "com.figma": {
-              "variableId": "VariableID:279:25",
-              "collection": "Tier 3 | components",
-              "scopes": [
-                "GAP",
-                "WIDTH_HEIGHT"
-              ]
-            }
-          }
-        }
-      },
-      "bullet": {
-        "offset": {
-          "$type": "dimension",
-          "$value": "{spacing.2}",
-          "$extensions": {
-            "com.figma": {
-              "variableId": "VariableID:279:19",
-              "collection": "Tier 3 | components",
-              "scopes": [
-                "WIDTH_HEIGHT"
-              ]
-            }
-          }
-        },
-        "width": {
-          "$type": "dimension",
-          "$value": "{spacing.4}",
-          "$extensions": {
-            "com.figma": {
-              "variableId": "VariableID:278:3",
-              "collection": "Tier 3 | components",
-              "scopes": [
-                "WIDTH_HEIGHT"
-              ]
-            }
-          }
-        }
-      },
       "content": {
         "gap": {
           "$type": "dimension",
@@ -2996,28 +3071,24 @@
           }
         }
       },
-      "lead": {
-        "body": {
-          "padding-y": {
-            "$type": "dimension",
-            "$value": "{spacing.padding.xlg}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:279:30",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "GAP",
-                  "WIDTH_HEIGHT"
-                ]
-              }
+      "figure": {
+        "padding-x": {
+          "$type": "dimension",
+          "$value": "{spacing.padding.lg}",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:412:890",
+              "collection": "Tier 3 | components",
+              "scopes": [
+                "GAP",
+                "WIDTH_HEIGHT"
+              ]
             }
           }
-        }
-      },
-      "media": {
+        },
         "padding-y": {
           "$type": "dimension",
-          "$value": "{spacing.padding.md}",
+          "$value": "{spacing.padding.lg}",
           "$extensions": {
             "com.figma": {
               "variableId": "VariableID:279:23",
@@ -3030,10 +3101,51 @@
           }
         }
       },
-      "meta": {
-        "gap-x": {
+      "gap-x": {
+        "$type": "dimension",
+        "$value": "{spacing.gap.3xlg}",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:409:882",
+            "collection": "Tier 3 | components",
+            "scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        }
+      },
+      "gap-y": {
+        "$type": "dimension",
+        "$value": "{spacing.gap.3xlg}",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:409:883",
+            "collection": "Tier 3 | components",
+            "scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        }
+      },
+      "headline": {
+        "gap": {
           "$type": "dimension",
-          "$value": "{spacing.gap.lg}",
+          "$value": "{spacing.gap.sm}",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:409:884",
+              "collection": "Tier 3 | components",
+              "scopes": [
+                "ALL_SCOPES"
+              ]
+            }
+          }
+        }
+      },
+      "meta": {
+        "gap": {
+          "$type": "dimension",
+          "$value": "{spacing.gap.sm}",
           "$extensions": {
             "com.figma": {
               "variableId": "VariableID:279:21",
@@ -3044,12 +3156,12 @@
             }
           }
         },
-        "gap-y": {
+        "padding-top": {
           "$type": "dimension",
-          "$value": "{spacing.gap.xsm}",
+          "$value": "{spacing.padding.lg}",
           "$extensions": {
             "com.figma": {
-              "variableId": "VariableID:279:22",
+              "variableId": "VariableID:417:1097",
               "collection": "Tier 3 | components",
               "scopes": [
                 "GAP"
@@ -3058,63 +3170,29 @@
           }
         }
       },
-      "spec": {
-        "gap": {
-          "$type": "dimension",
-          "$value": "{spacing.gap.sm}",
-          "$extensions": {
-            "com.figma": {
-              "variableId": "VariableID:279:27",
-              "collection": "Tier 3 | components",
-              "scopes": [
-                "GAP"
-              ]
-            }
-          }
-        },
-        "item": {
-          "gap": {
-            "$type": "dimension",
-            "$value": "{spacing.gap.sm}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:279:29",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "GAP"
-                ]
-              }
-            }
-          }
-        },
-        "list": {
-          "gap": {
-            "$type": "dimension",
-            "$value": "{spacing.gap.xxsm}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:279:28",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "GAP"
-                ]
-              }
-            }
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{section.padding}",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:409:475",
+            "collection": "Tier 3 | components",
+            "scopes": [
+              "ALL_SCOPES"
+            ]
           }
         }
       },
-      "specs": {
-        "gap-y": {
-          "$type": "dimension",
-          "$value": "{spacing.gap.lg}",
-          "$extensions": {
-            "com.figma": {
-              "variableId": "VariableID:279:26",
-              "collection": "Tier 3 | components",
-              "scopes": [
-                "GAP"
-              ]
-            }
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{section.padding}",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:409:881",
+            "collection": "Tier 3 | components",
+            "scopes": [
+              "ALL_SCOPES"
+            ]
           }
         }
       }
@@ -3671,7 +3749,7 @@
     "typography": {
       "font-family": {
         "$type": "fontFamily",
-        "$value": "{typography.font-family.base}",
+        "$value": "{typography.label-default.font-family}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:10:81",
@@ -3682,7 +3760,7 @@
       },
       "font-size": {
         "$type": "dimension",
-        "$value": "{typography.font-size.16}",
+        "$value": "{typography.label-default.font-size}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:10:83",
@@ -3693,7 +3771,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{typography.font-weight.500}",
+        "$value": "{typography.label-default.font-weight}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:10:82",
@@ -3704,7 +3782,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": "{typography.letter-spacing.0}",
+        "$value": "{typography.label-default.letter-spacing}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:10:85",
@@ -3715,7 +3793,7 @@
       },
       "line-height": {
         "$type": "dimension",
-        "$value": "{typography.line-height.24}",
+        "$value": "{typography.label-default.line-height}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:10:84",
@@ -3726,7 +3804,7 @@
       },
       "text-transform": {
         "$type": "string",
-        "$value": "{typography.text-transform.none}",
+        "$value": "{typography.label-default.text-transform}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:10:86",
@@ -4017,148 +4095,6 @@
                 "WIDTH_HEIGHT"
               ]
             }
-          }
-        }
-      }
-    }
-  },
-  "media-frame": {
-    "border": {
-      "radius": {
-        "default": {
-          "$type": "dimension",
-          "$value": "{border.radius.none}",
-          "$extensions": {
-            "com.figma": {
-              "variableId": "VariableID:261:32",
-              "collection": "Tier 3 | components",
-              "scopes": [
-                "CORNER_RADIUS"
-              ]
-            }
-          }
-        }
-      },
-      "width": {
-        "default": {
-          "$type": "dimension",
-          "$value": "{border.width.default}",
-          "$extensions": {
-            "com.figma": {
-              "variableId": "VariableID:261:30",
-              "collection": "Tier 3 | components",
-              "scopes": [
-                "STROKE_FLOAT"
-              ]
-            }
-          }
-        }
-      }
-    },
-    "color": {
-      "default": {
-        "background": {
-          "default": {
-            "$type": "color",
-            "$value": "{color.background.subtle-hover}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:261:28",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL"
-                ]
-              }
-            }
-          }
-        },
-        "border": {
-          "default": {
-            "$type": "color",
-            "$value": "{color.border.subtle}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:261:29",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          }
-        }
-      }
-    },
-    "spacing": {
-      "gap": {
-        "$type": "dimension",
-        "$value": "{container.gutter}",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:261:35",
-            "collection": "Tier 3 | components",
-            "scopes": [
-              "GAP"
-            ]
-          }
-        }
-      },
-      "mobile": {
-        "padding-x": {
-          "$type": "dimension",
-          "$value": "{spacing.padding.sm}",
-          "$extensions": {
-            "com.figma": {
-              "variableId": "VariableID:261:39",
-              "collection": "Tier 3 | components",
-              "scopes": [
-                "GAP",
-                "WIDTH_HEIGHT"
-              ]
-            }
-          }
-        },
-        "padding-y": {
-          "$type": "dimension",
-          "$value": "{spacing.padding.sm}",
-          "$extensions": {
-            "com.figma": {
-              "variableId": "VariableID:261:40",
-              "collection": "Tier 3 | components",
-              "scopes": [
-                "GAP",
-                "WIDTH_HEIGHT"
-              ]
-            }
-          }
-        }
-      },
-      "padding-x": {
-        "$type": "dimension",
-        "$value": "{spacing.padding.md}",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:261:36",
-            "collection": "Tier 3 | components",
-            "scopes": [
-              "GAP",
-              "WIDTH_HEIGHT"
-            ]
-          }
-        }
-      },
-      "padding-y": {
-        "$type": "dimension",
-        "$value": "{spacing.padding.md}",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:261:37",
-            "collection": "Tier 3 | components",
-            "scopes": [
-              "GAP",
-              "WIDTH_HEIGHT"
-            ]
           }
         }
       }
@@ -5168,104 +5104,80 @@
     }
   },
   "stat-band": {
-    "border": {
-      "width": {
+    "color": {
+      "headline": {
         "default": {
-          "$type": "dimension",
-          "$value": "{border.width.default}",
+          "$type": "color",
+          "$value": "{color.content.headline}",
           "$extensions": {
             "com.figma": {
-              "variableId": "VariableID:273:9",
+              "variableId": "VariableID:273:8",
               "collection": "Tier 3 | components",
               "scopes": [
-                "STROKE_FLOAT"
+                "SHAPE_FILL",
+                "TEXT_FILL"
+              ]
+            }
+          }
+        }
+      },
+      "label": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.content.subtle}",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:273:3",
+              "collection": "Tier 3 | components",
+              "scopes": [
+                "SHAPE_FILL",
+                "TEXT_FILL"
+              ]
+            }
+          }
+        }
+      },
+      "supporting-text": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.content.subtle}",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:397:537",
+              "collection": "Tier 3 | components",
+              "scopes": [
+                "SHAPE_FILL",
+                "TEXT_FILL"
+              ]
+            }
+          }
+        }
+      },
+      "value": {
+        "default": {
+          "$type": "color",
+          "$value": "{color.content.headline-brand}",
+          "$extensions": {
+            "com.figma": {
+              "variableId": "VariableID:273:7",
+              "collection": "Tier 3 | components",
+              "scopes": [
+                "SHAPE_FILL",
+                "TEXT_FILL"
               ]
             }
           }
         }
       }
     },
-    "color": {
-      "label": {
-        "content": {
-          "default": {
-            "$type": "color",
-            "$value": "{color.content.subtle}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:273:3",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "SHAPE_FILL",
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "meta": {
-        "content": {
-          "default": {
-            "$type": "color",
-            "$value": "{color.content.subtle}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:273:8",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "SHAPE_FILL",
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "rule": {
-        "border": {
-          "default": {
-            "$type": "color",
-            "$value": "{color.border.strong}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:273:2",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "value": {
-        "content": {
-          "default": {
-            "$type": "color",
-            "$value": "{color.content.headline-brand}",
-            "$extensions": {
-              "com.figma": {
-                "variableId": "VariableID:273:7",
-                "collection": "Tier 3 | components",
-                "scopes": [
-                  "SHAPE_FILL",
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        }
-      }
-    },
     "spacing": {
-      "figure": {
+      "content": {
         "gap": {
           "$type": "dimension",
           "$value": "{spacing.gap.sm}",
           "$extensions": {
             "com.figma": {
-              "variableId": "VariableID:273:15",
+              "variableId": "VariableID:397:76",
               "collection": "Tier 3 | components",
               "scopes": [
                 "GAP"
@@ -5276,7 +5188,7 @@
       },
       "gap": {
         "$type": "dimension",
-        "$value": "{spacing.gap.3xlg}",
+        "$value": "{spacing.gap.lg}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:273:12",
@@ -5284,49 +5196,6 @@
             "scopes": [
               "GAP"
             ]
-          }
-        }
-      },
-      "padding-y": {
-        "$type": "dimension",
-        "$value": "{spacing.padding.4xlg}",
-        "$extensions": {
-          "com.figma": {
-            "variableId": "VariableID:273:10",
-            "collection": "Tier 3 | components",
-            "scopes": [
-              "GAP",
-              "WIDTH_HEIGHT"
-            ]
-          }
-        }
-      },
-      "stat": {
-        "gap": {
-          "$type": "dimension",
-          "$value": "{spacing.gap.lg}",
-          "$extensions": {
-            "com.figma": {
-              "variableId": "VariableID:273:13",
-              "collection": "Tier 3 | components",
-              "scopes": [
-                "GAP"
-              ]
-            }
-          }
-        },
-        "padding-x": {
-          "$type": "dimension",
-          "$value": "{spacing.padding.md}",
-          "$extensions": {
-            "com.figma": {
-              "variableId": "VariableID:273:14",
-              "collection": "Tier 3 | components",
-              "scopes": [
-                "GAP",
-                "WIDTH_HEIGHT"
-              ]
-            }
           }
         }
       }
