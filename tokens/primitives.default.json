@@ -4829,12 +4829,34 @@
               }
             }
           },
+          "primary": {
+            "$type": "color",
+            "$value": "{color.brand.default}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:16202:17",
+                "collection": "Tier 1  |  base values",
+                "scopes": []
+              }
+            }
+          },
           "raised": {
             "$type": "color",
             "$value": "{color.transparency.white.10}",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:15973:208",
+                "collection": "Tier 1  |  base values",
+                "scopes": []
+              }
+            }
+          },
+          "secondary": {
+            "$type": "color",
+            "$value": "{color.brand.secondary.500}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:16202:16",
                 "collection": "Tier 1  |  base values",
                 "scopes": []
               }
@@ -5507,6 +5529,17 @@
               }
             }
           },
+          "default-blur": {
+            "$type": "color",
+            "$value": "{color.grayscale.white}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:16221:5",
+                "collection": "Tier 1  |  base values",
+                "scopes": []
+              }
+            }
+          },
           "disabled": {
             "$type": "color",
             "$value": "{color.gray-charcoal.50}",
@@ -5562,12 +5595,34 @@
               }
             }
           },
+          "primary": {
+            "$type": "color",
+            "$value": "{color.brand.default}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:16202:9",
+                "collection": "Tier 1  |  base values",
+                "scopes": []
+              }
+            }
+          },
           "raised": {
             "$type": "color",
             "$value": "{color.transparency.white.10}",
             "$extensions": {
               "com.figma": {
                 "variableId": "VariableID:15973:207",
+                "collection": "Tier 1  |  base values",
+                "scopes": []
+              }
+            }
+          },
+          "secondary": {
+            "$type": "color",
+            "$value": "{color.brand.secondary.500}",
+            "$extensions": {
+              "com.figma": {
+                "variableId": "VariableID:16202:10",
                 "collection": "Tier 1  |  base values",
                 "scopes": []
               }
@@ -8577,7 +8632,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -8674,7 +8728,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -8691,7 +8744,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -8708,7 +8760,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -8725,7 +8776,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -8758,7 +8808,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -8775,7 +8824,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -8810,7 +8858,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -8907,7 +8954,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -8924,7 +8970,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -8941,7 +8986,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -8958,7 +9002,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -8991,7 +9034,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -9008,7 +9050,6 @@
             "collection": "Tier 1  |  base values",
             "scopes": [
               "EFFECT_FLOAT",
-              "FONT_VARIATIONS",
               "GAP",
               "PARAGRAPH_SPACING",
               "WIDTH_HEIGHT"
@@ -9052,6 +9093,32 @@
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:15845:1121",
+            "collection": "Tier 1  |  base values",
+            "scopes": [
+              "FONT_FAMILY"
+            ]
+          }
+        }
+      },
+      "neue-haas-display": {
+        "$type": "fontFamily",
+        "$value": "Neue Haas Grotesk Display Pro",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:16143:3",
+            "collection": "Tier 1  |  base values",
+            "scopes": [
+              "FONT_FAMILY"
+            ]
+          }
+        }
+      },
+      "neue-haas-text": {
+        "$type": "fontFamily",
+        "$value": "Neue Haas Grotesk Text Pro",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:16143:2",
             "collection": "Tier 1  |  base values",
             "scopes": [
               "FONT_FAMILY"
@@ -9352,6 +9419,22 @@
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:8335:1385",
+            "collection": "Tier 1  |  base values",
+            "scopes": [
+              "FONT_SIZE"
+            ]
+          }
+        }
+      },
+      "144": {
+        "$type": "dimension",
+        "$value": {
+          "value": 144,
+          "unit": "px"
+        },
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:16156:2",
             "collection": "Tier 1  |  base values",
             "scopes": [
               "FONT_SIZE"
@@ -9914,10 +9997,10 @@
           }
         }
       },
-      "112": {
+      "144": {
         "$type": "dimension",
         "$value": {
-          "value": 112,
+          "value": 144,
           "unit": "px"
         },
         "$extensions": {

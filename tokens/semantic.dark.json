@@ -57,6 +57,29 @@
           }
         }
       },
+      "default-blur": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            null,
+            null,
+            null
+          ],
+          "alpha": 1,
+          "hex": "#NaNNaNNaN"
+        },
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:16221:7",
+            "collection": "Tier 2  |  semantic color",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL"
+            ]
+          }
+        }
+      },
       "disabled": {
         "$type": "color",
         "$value": "{color.role.dark.background.disabled}",
@@ -769,6 +792,19 @@
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:15827:820",
+            "collection": "Tier 2  |  semantic color",
+            "scopes": [
+              "ALL_FILLS"
+            ]
+          }
+        }
+      },
+      "meta-dark": {
+        "$type": "color",
+        "$value": "{color.role.dark.background.default}",
+        "$extensions": {
+          "com.figma": {
+            "variableId": "VariableID:16207:68",
             "collection": "Tier 2  |  semantic color",
             "scopes": [
               "ALL_FILLS"

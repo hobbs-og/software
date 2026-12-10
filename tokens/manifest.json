@@ -28,6 +28,10 @@
           "file": "tokens/grid.large.json"
         },
         {
+          "name": "default",
+          "file": "tokens/grid.default.json"
+        },
+        {
           "name": "medium",
           "file": "tokens/grid.medium.json"
         },
