@@ -24,8 +24,8 @@
       "tier": "layout",
       "modes": [
         {
-          "name": "large",
-          "file": "tokens/grid.large.json"
+          "name": "default",
+          "file": "tokens/grid.default.json"
         },
         {
           "name": "medium",
