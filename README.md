@@ -104,7 +104,7 @@ Import `@hobbs-og/software/grid.css` after `tokens.css`. It is generated from th
 - On 2 columns, every span is full width.
 - `.subgrid` on a span lays its children on the page's own tracks, so nested spans line up with the page columns and remap with them. It replaces the old `.columns--N` containers.
 - Empty `span`/`div` children are spacers: they shift content on the 12-column grid and are hidden below it.
-- **Grid:** `--columns`, `--container-gutter`, `--section-padding` and `--section-gap` change at 35em (560px) and 60em (960px). Breakpoints use `em` so they move with the user's browser font size.
+- **Grid:** `--container-columns`, `--container-gap-x` and `--section-padding` change at 35em (560px) and 60em (960px). Breakpoints use `em` so they move with the user's browser font size.
 - **Font:** every font-family token falls back to the OS system sans-serif, then Helvetica: `"Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, sans-serif`. Inter is self-hosted, never loaded from the Google Fonts CDN (see Fonts below).
 
 ### Components (web)

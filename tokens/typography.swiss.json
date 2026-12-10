@@ -207,7 +207,7 @@
       },
       "line-height": {
         "$type": "dimension",
-        "$value": "{typography.line-height.28}",
+        "$value": "{typography.line-height.32}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5851:2132",
@@ -264,7 +264,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": "{typography.letter-spacing.0}",
+        "$value": "{typography.body-default.letter-spacing}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5851:2151",
@@ -332,10 +332,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -1.4,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.minus-half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5849:2314",
@@ -381,7 +378,7 @@
       },
       "font-size": {
         "$type": "dimension",
-        "$value": "{typography.font-size.96}",
+        "$value": "{typography.font-size.72}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5838:2740",
@@ -403,10 +400,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -3.36,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.minus-2}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5838:2742",
@@ -417,7 +411,7 @@
       },
       "line-height": {
         "$type": "dimension",
-        "$value": "{typography.line-height.104}",
+        "$value": "{typography.line-height.80}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5838:2741",
@@ -474,10 +468,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -2.8,
-          "unit": "px"
-        },
+        "$value": "{typography.display-default-mobile.letter-spacing}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:16096:48",
@@ -499,7 +490,7 @@
       },
       "text-transform": {
         "$type": "string",
-        "$value": "{typography.text-transform.uppercase}",
+        "$value": "{typography.display-default-mobile.text-transform}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:16096:49",
@@ -545,10 +536,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -4.8,
-          "unit": "px"
-        },
+        "$value": "{typography.display-default.letter-spacing}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:16096:42",
@@ -570,7 +558,7 @@
       },
       "text-transform": {
         "$type": "string",
-        "$value": "{typography.text-transform.uppercase}",
+        "$value": "{typography.display-default.text-transform}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:16096:43",
@@ -616,10 +604,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -1.68,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.minus-half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2326",
@@ -665,7 +650,7 @@
       },
       "font-size": {
         "$type": "dimension",
-        "$value": "{typography.font-size.56}",
+        "$value": "{typography.font-size.64}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2318",
@@ -676,7 +661,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{typography.font-weight.200}",
+        "$value": "{typography.font-weight.500}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2317",
@@ -687,10 +672,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -1.68,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.minus-half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2320",
@@ -701,7 +683,7 @@
       },
       "line-height": {
         "$type": "dimension",
-        "$value": "{typography.line-height.64}",
+        "$value": "{typography.line-height.72}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2319",
@@ -725,7 +707,7 @@
     "font-family": {
       "accent": {
         "$type": "fontFamily",
-        "$value": "{typography.font-family.inter}",
+        "$value": "{typography.font-family.libre}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:15845:1119",
@@ -738,7 +720,7 @@
       },
       "base": {
         "$type": "fontFamily",
-        "$value": "{typography.font-family.inter}",
+        "$value": "{typography.font-family.neue-haas-text}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:14251:525",
@@ -751,7 +733,7 @@
       },
       "headline": {
         "$type": "fontFamily",
-        "$value": "{typography.font-family.inter}",
+        "$value": "{typography.font-family.neue-haas-text}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:14251:524",
@@ -779,7 +761,7 @@
       },
       "font-size": {
         "$type": "dimension",
-        "$value": "{typography.font-size.40}",
+        "$value": "{typography.font-size.32}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2348",
@@ -805,10 +787,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.8,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.minus-half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2350",
@@ -821,7 +800,7 @@
       },
       "line-height": {
         "$type": "dimension",
-        "$value": "{typography.line-height.48}",
+        "$value": "{typography.line-height.40}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2349",
@@ -882,10 +861,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.8,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.minus-half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2344",
@@ -959,10 +935,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.64,
-          "unit": "px"
-        },
+        "$value": "{typography.headline-default-mobile.letter-spacing}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:16096:12",
@@ -1036,10 +1009,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.96,
-          "unit": "px"
-        },
+        "$value": "{typography.headline-default.letter-spacing}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:16096:6",
@@ -1113,10 +1083,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.96,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.minus-half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2338",
@@ -1179,7 +1146,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{typography.font-weight.700}",
+        "$value": "{typography.font-weight.500}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2329",
@@ -1190,7 +1157,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": "{typography.letter-spacing.half}",
+        "$value": "{typography.letter-spacing.minus-half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2332",
@@ -1264,10 +1231,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.64,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.0}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2368",
@@ -1330,7 +1294,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{typography.font-weight.700}",
+        "$value": "{typography.font-weight.600}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2359",
@@ -1341,10 +1305,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.64,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.minus-half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2362",
@@ -1486,10 +1447,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.18,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.0}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2398",
@@ -1633,10 +1591,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.64,
-          "unit": "px"
-        },
+        "$value": "{typography.headline-default-mobile.letter-spacing}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:16096:36",
@@ -1710,10 +1665,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.8,
-          "unit": "px"
-        },
+        "$value": "{typography.headline-default.letter-spacing}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:16096:30",
@@ -1844,7 +1796,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{typography.font-weight.500}",
+        "$value": "{typography.font-weight.400}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:14010:5388",
@@ -1855,10 +1807,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": 0.72,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:14010:5384",
@@ -1934,10 +1883,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.36,
-          "unit": "px"
-        },
+        "$value": "{typography.title-default.letter-spacing}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:16100:18",
@@ -2011,10 +1957,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.48,
-          "unit": "px"
-        },
+        "$value": "{typography.title-default.letter-spacing}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:16100:12",
@@ -2049,7 +1992,7 @@
     "title-default": {
       "font-family": {
         "$type": "fontFamily",
-        "$value": "{typography.font-family.base}",
+        "$value": "{typography.font-family.headline}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2382",
@@ -2082,10 +2025,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.36,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.minus-half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2386",
@@ -2159,10 +2099,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.64,
-          "unit": "px"
-        },
+        "$value": "{typography.headline-default.letter-spacing}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:16096:24",
@@ -2236,10 +2173,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.8,
-          "unit": "px"
-        },
+        "$value": "{typography.headline-default.letter-spacing}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:16096:18",
@@ -2274,7 +2208,7 @@
     "title-lg-mobile": {
       "font-family": {
         "$type": "fontFamily",
-        "$value": "{typography.font-family.base}",
+        "$value": "{typography.font-family.headline}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2376",
@@ -2307,10 +2241,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.48,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.minus-half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2380",
@@ -2345,7 +2276,7 @@
     "title-lg": {
       "font-family": {
         "$type": "fontFamily",
-        "$value": "{typography.font-family.base}",
+        "$value": "{typography.font-family.headline}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2370",
@@ -2378,10 +2309,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.48,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.minus-half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2374",
@@ -2427,7 +2355,7 @@
       },
       "font-size": {
         "$type": "dimension",
-        "$value": "{typography.font-size.20}",
+        "$value": "{typography.font-size.24}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2390",
@@ -2438,7 +2366,7 @@
       },
       "font-weight": {
         "$type": "fontWeight",
-        "$value": "{typography.font-weight.500}",
+        "$value": "{typography.font-weight.400}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2389",
@@ -2449,10 +2377,7 @@
       },
       "letter-spacing": {
         "$type": "dimension",
-        "$value": {
-          "value": -0.3,
-          "unit": "px"
-        },
+        "$value": "{typography.letter-spacing.minus-half}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2392",
@@ -2463,7 +2388,7 @@
       },
       "line-height": {
         "$type": "dimension",
-        "$value": "{typography.line-height.28}",
+        "$value": "{typography.line-height.32}",
         "$extensions": {
           "com.figma": {
             "variableId": "VariableID:5850:2391",

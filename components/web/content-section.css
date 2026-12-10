@@ -90,7 +90,7 @@
 :is(.content-section__support, .content-section__part) {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--content-section-spacing-columns-width)), 1fr));
-  gap: var(--content-section-spacing-columns-gap-y) var(--container-gutter);
+  gap: var(--content-section-spacing-columns-gap-y) var(--container-gap-x);
   color: var(--content-section-color-body-content-default);
 }
 
@@ -115,7 +115,7 @@
 .content-section__notes {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--content-section-spacing-columns-gap-y) var(--container-gutter);
+  gap: var(--content-section-spacing-columns-gap-y) var(--container-gap-x);
 }
 
 @media (max-width: 34.9375em) {

@@ -59,7 +59,7 @@
 .page-hero__band {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--page-hero-spacing-band-gap-y) var(--container-gutter);
+  gap: var(--page-hero-spacing-band-gap-y) var(--container-gap-x);
   margin: 0;
 }
 
@@ -173,7 +173,7 @@
 @media (min-width: 60em) {
   .page-hero__specs {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: var(--container-gutter);
+    column-gap: var(--container-gap-x);
   }
 
   .page-hero__specs > .feature-row__spec--tall {

@@ -94,7 +94,7 @@ function buildCss() {
   const layoutEntries = (mode) => layoutKeys(model).map((k) => [cssVar(k), cssValue(k, { semantic: semanticDefault, layout: mode })]);
   out.push(block(':root', layoutEntries(layoutBase)));
   for (const mode of model.layoutModes.slice(1)) {
-    const minWidth = model.layout[mode].get('min-width').value.value;
+    const minWidth = model.layout[mode].get('container.min-width').value.value;
     // em, not rem: media queries resolve em against the browser default, so they track user font-size settings.
     out.push(`@media (min-width: ${Number((minWidth / ROOT_FONT_SIZE).toFixed(4))}em) {\n${block(':root', layoutEntries(mode), '  ')}}\n`);
   }
@@ -154,7 +154,7 @@ const MIDDLE_BUCKETS = [
 ];
 
 function gridColumns(mode) {
-  const t = model.layout[mode].get('columns');
+  const t = model.layout[mode].get('container.columns');
   if (!t || typeof t.value !== 'number') throw new Error(`Grid mode "${mode}" needs a numeric columns token`);
   return t.value;
 }
@@ -165,13 +165,13 @@ function buildGridCss() {
   const max = gridColumns(large);
   const spans = Array.from({ length: max }, (_, i) => i + 1);
   const sel = (list) => list.map((n) => `.span-${n}`).join(',\n');
-  const media = (mode) => `@media (min-width: ${Number((model.layout[mode].get('min-width').value.value / ROOT_FONT_SIZE).toFixed(4))}em)`;
+  const media = (mode) => `@media (min-width: ${Number((model.layout[mode].get('container.min-width').value.value / ROOT_FONT_SIZE).toFixed(4))}em)`;
   const out = [`/* ${HEADER} */\n`];
 
   out.push(`.grid {
   display: grid;
-  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
-  gap: var(--container-gutter);
+  grid-template-columns: repeat(var(--container-columns), minmax(0, 1fr));
+  gap: var(--container-gap-x);
 }
 
 /* A span that lays its children on the parent grid's tracks. Gaps are inherited. */

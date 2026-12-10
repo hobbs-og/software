@@ -137,7 +137,7 @@ export function loadTokens() {
 }
 
 function layoutMinWidth(model, mode) {
-  const t = model.layout[mode].get('min-width');
+  const t = model.layout[mode].get('container.min-width');
   if (!t || t.type !== 'dimension') throw new Error(`Grid mode "${mode}" needs a min-width dimension token`);
   return t.value.value;
 }
