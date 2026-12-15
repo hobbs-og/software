@@ -439,19 +439,19 @@ public enum SoftwareTokens {
 
     public enum Chip {
         /// chip/border/radius/default
-        public static let borderRadiusDefault: CGFloat = 9999
+        public static let borderRadiusDefault: CGFloat = 2
 
         /// chip/border/width/default
         public static let borderWidthDefault: CGFloat = 1
 
         /// chip/color/default/background/default
-        public static let colorDefaultBackgroundDefault = SwiftUI.Color(light: 0xFFFFFFFF, dark: 0x0D0F16FF)
+        public static let colorDefaultBackgroundDefault = SwiftUI.Color(light: 0xF7F7F7FF, dark: 0x161925FF)
 
         /// chip/color/default/border/default
         public static let colorDefaultBorderDefault = SwiftUI.Color(light: 0x6F7078FF, dark: 0x6F7078FF)
 
         /// chip/color/default/content/default
-        public static let colorDefaultContentDefault = SwiftUI.Color(light: 0x0D0F16FF, dark: 0xF3F4F4FF)
+        public static let colorDefaultContentDefault = SwiftUI.Color(light: 0x42454EFF, dark: 0xC5C6C9FF)
 
         /// chip/color/draft/background/default
         public static let colorDraftBackgroundDefault = SwiftUI.Color(light: 0xECEEFCFF, dark: 0x15193FFF)
@@ -502,7 +502,7 @@ public enum SoftwareTokens {
         public static let spacingDefaultPaddingX: CGFloat = 8
 
         /// chip/spacing/default/padding-y
-        public static let spacingDefaultPaddingY: CGFloat = 2
+        public static let spacingDefaultPaddingY: CGFloat = 4
 
         /// chip/spacing/groups/gap
         public static let spacingGroupsGap: CGFloat = 4
@@ -948,71 +948,92 @@ public enum SoftwareTokens {
     }
 
     public enum FeatureRow {
-        /// feature-row/color/bullet/background/default
-        public static let colorBulletBackgroundDefault = SwiftUI.Color(light: 0x254EDBFF, dark: 0x254EDBFF)
+        /// feature-row/border/default
+        public static let borderDefault = SwiftUI.Color(light: 0xC5C6C9FF, dark: 0x42454EFF)
 
-        /// feature-row/color/detail/content/default
-        public static let colorDetailContentDefault = SwiftUI.Color(light: 0x42454EFF, dark: 0xC5C6C9FF)
+        /// feature-row/border/width/default
+        public static let borderWidthDefault: CGFloat = 1
 
-        /// feature-row/color/lead/content/default
-        public static let colorLeadContentDefault = SwiftUI.Color(light: 0x42454EFF, dark: 0xC5C6C9FF)
+        /// feature-row/color/background/brand
+        public static let colorBackgroundBrand = SwiftUI.Color(light: 0x254EDBFF, dark: 0x254EDBFF)
 
-        /// feature-row/color/meta/content/default
-        public static let colorMetaContentDefault = SwiftUI.Color(light: 0x6F7078FF, dark: 0x8C8F9BFF)
+        /// feature-row/color/background/default
+        public static let colorBackgroundDefault = SwiftUI.Color(light: 0xFFFFFFFF, dark: 0x0D0F16FF)
 
-        /// feature-row/color/number/content/default
-        public static let colorNumberContentDefault = SwiftUI.Color(light: 0x254EDBFF, dark: 0x6690FFFF)
+        /// feature-row/color/background/figure/brand
+        public static let colorBackgroundFigureBrand = SwiftUI.Color(light: 0x254EDBFF, dark: 0x6690FFFF)
 
-        /// feature-row/color/spec-label/content/default
-        public static let colorSpecLabelContentDefault = SwiftUI.Color(light: 0x6F7078FF, dark: 0x8C8F9BFF)
+        /// feature-row/color/background/figure/default
+        public static let colorBackgroundFigureDefault = SwiftUI.Color(light: 0xFFFFFFFF, dark: 0x0D0F16FF)
 
-        /// feature-row/color/spec/content/default
-        public static let colorSpecContentDefault = SwiftUI.Color(light: 0x0D0F16FF, dark: 0xF3F4F4FF)
+        /// feature-row/color/background/figure/hover
+        public static let colorBackgroundFigureHover = SwiftUI.Color(light: 0xF7F7F7FF, dark: 0x161925FF)
 
-        /// feature-row/color/title/content/default
-        public static let colorTitleContentDefault = SwiftUI.Color(light: 0x0D0F16FF, dark: 0xF3F4F4FF)
+        /// feature-row/color/background/figure/knockout
+        public static let colorBackgroundFigureKnockout = SwiftUI.Color(light: 0x252525FF, dark: 0x42454EFF)
 
-        /// feature-row/color/title/content/hover
-        public static let colorTitleContentHover = SwiftUI.Color(light: 0x254EDBFF, dark: 0x6690FFFF)
+        /// feature-row/color/background/figure/secondary
+        public static let colorBackgroundFigureSecondary = SwiftUI.Color(light: 0x436C8AFF, dark: 0x436C8AFF)
 
-        /// feature-row/spacing/body/gap
-        public static let spacingBodyGap: CGFloat = 24
+        /// feature-row/color/background/figure/subtle
+        public static let colorBackgroundFigureSubtle = SwiftUI.Color(light: 0xF7F7F7FF, dark: 0x161925FF)
 
-        /// feature-row/spacing/body/padding-y
-        public static let spacingBodyPaddingY: CGFloat = 24
+        /// feature-row/color/background/figure/tertiary
+        public static let colorBackgroundFigureTertiary = SwiftUI.Color(light: 0xF9EFBBFF, dark: 0x2C1900FF)
 
-        /// feature-row/spacing/bullet/offset
-        public static let spacingBulletOffset: CGFloat = 2
+        /// feature-row/color/background/hover
+        public static let colorBackgroundHover = SwiftUI.Color(light: 0xF7F7F7FF, dark: 0x161925FF)
 
-        /// feature-row/spacing/bullet/width
-        public static let spacingBulletWidth: CGFloat = 4
+        /// feature-row/color/background/subtle
+        public static let colorBackgroundSubtle = SwiftUI.Color(light: 0xF7F7F7FF, dark: 0x161925FF)
+
+        /// feature-row/color/border/default
+        public static let colorBorderDefault = SwiftUI.Color(light: 0xC5C6C9FF, dark: 0x42454EFF)
+
+        /// feature-row/color/content/headline/default
+        public static let colorContentHeadlineDefault = SwiftUI.Color(light: 0x0D0F16FF, dark: 0xF3F4F4FF)
+
+        /// feature-row/color/content/headline/hover
+        public static let colorContentHeadlineHover = SwiftUI.Color(light: 0x254EDBFF, dark: 0x6690FFFF)
+
+        /// feature-row/color/content/lead/default
+        public static let colorContentLeadDefault = SwiftUI.Color(light: 0x42454EFF, dark: 0xC5C6C9FF)
+
+        /// feature-row/color/content/meta/primary
+        public static let colorContentMetaPrimary = SwiftUI.Color(light: 0x254EDBFF, dark: 0x254EDBFF)
+
+        /// feature-row/color/content/meta/tags
+        public static let colorContentMetaTags = SwiftUI.Color(light: 0x0D0F16FF, dark: 0xF3F4F4FF)
 
         /// feature-row/spacing/content/gap
         public static let spacingContentGap: CGFloat = 8
 
-        /// feature-row/spacing/lead/body/padding-y
-        public static let spacingLeadBodyPaddingY: CGFloat = 32
+        /// feature-row/spacing/figure/padding-x
+        public static let spacingFigurePaddingX: CGFloat = 24
 
-        /// feature-row/spacing/media/padding-y
-        public static let spacingMediaPaddingY: CGFloat = 16
+        /// feature-row/spacing/figure/padding-y
+        public static let spacingFigurePaddingY: CGFloat = 24
 
-        /// feature-row/spacing/meta/gap-x
-        public static let spacingMetaGapX: CGFloat = 24
+        /// feature-row/spacing/gap-x
+        public static let spacingGapX: CGFloat = 48
 
-        /// feature-row/spacing/meta/gap-y
-        public static let spacingMetaGapY: CGFloat = 4
+        /// feature-row/spacing/gap-y
+        public static let spacingGapY: CGFloat = 48
 
-        /// feature-row/spacing/spec/gap
-        public static let spacingSpecGap: CGFloat = 8
+        /// feature-row/spacing/headline/gap
+        public static let spacingHeadlineGap: CGFloat = 8
 
-        /// feature-row/spacing/spec/item/gap
-        public static let spacingSpecItemGap: CGFloat = 8
+        /// feature-row/spacing/meta/gap
+        public static let spacingMetaGap: CGFloat = 8
 
-        /// feature-row/spacing/spec/list/gap
-        public static let spacingSpecListGap: CGFloat = 2
+        /// feature-row/spacing/meta/padding-top
+        public static let spacingMetaPaddingTop: CGFloat = 24
 
-        /// feature-row/spacing/specs/gap-y
-        public static let spacingSpecsGapY: CGFloat = 24
+        /// feature-row/spacing/padding-x
+        public static let spacingPaddingX: CGFloat = 16
+
+        /// feature-row/spacing/padding-y
+        public static let spacingPaddingY: CGFloat = 16
     }
 
     public enum Field {
@@ -1205,35 +1226,6 @@ public enum SoftwareTokens {
 
         /// hyperlink/spacing/cta/padding-y
         public static let spacingCtaPaddingY: CGFloat = 16
-    }
-
-    public enum MediaFrame {
-        /// media-frame/border/radius/default
-        public static let borderRadiusDefault: CGFloat = 0
-
-        /// media-frame/border/width/default
-        public static let borderWidthDefault: CGFloat = 1
-
-        /// media-frame/color/default/background/default
-        public static let colorDefaultBackgroundDefault = SwiftUI.Color(light: 0xD9D9D9FF, dark: 0x42454EFF)
-
-        /// media-frame/color/default/border/default
-        public static let colorDefaultBorderDefault = SwiftUI.Color(light: 0xC5C6C9FF, dark: 0x42454EFF)
-
-        /// media-frame/spacing/gap
-        public static let spacingGap: CGFloat = 16
-
-        /// media-frame/spacing/mobile/padding-x
-        public static let spacingMobilePaddingX: CGFloat = 8
-
-        /// media-frame/spacing/mobile/padding-y
-        public static let spacingMobilePaddingY: CGFloat = 8
-
-        /// media-frame/spacing/padding-x
-        public static let spacingPaddingX: CGFloat = 16
-
-        /// media-frame/spacing/padding-y
-        public static let spacingPaddingY: CGFloat = 16
     }
 
     public enum Motion {
@@ -1617,35 +1609,23 @@ public enum SoftwareTokens {
     }
 
     public enum StatBand {
-        /// stat-band/border/width/default
-        public static let borderWidthDefault: CGFloat = 1
+        /// stat-band/color/headline/default
+        public static let colorHeadlineDefault = SwiftUI.Color(light: 0x0D0F16FF, dark: 0xF3F4F4FF)
 
-        /// stat-band/color/label/content/default
-        public static let colorLabelContentDefault = SwiftUI.Color(light: 0x6F7078FF, dark: 0x8C8F9BFF)
+        /// stat-band/color/label/default
+        public static let colorLabelDefault = SwiftUI.Color(light: 0x6F7078FF, dark: 0x8C8F9BFF)
 
-        /// stat-band/color/meta/content/default
-        public static let colorMetaContentDefault = SwiftUI.Color(light: 0x6F7078FF, dark: 0x8C8F9BFF)
+        /// stat-band/color/supporting-text/default
+        public static let colorSupportingTextDefault = SwiftUI.Color(light: 0x6F7078FF, dark: 0x8C8F9BFF)
 
-        /// stat-band/color/rule/border/default
-        public static let colorRuleBorderDefault = SwiftUI.Color(light: 0x6F7078FF, dark: 0x6F7078FF)
+        /// stat-band/color/value/default
+        public static let colorValueDefault = SwiftUI.Color(light: 0x254EDBFF, dark: 0x6690FFFF)
 
-        /// stat-band/color/value/content/default
-        public static let colorValueContentDefault = SwiftUI.Color(light: 0x254EDBFF, dark: 0x6690FFFF)
-
-        /// stat-band/spacing/figure/gap
-        public static let spacingFigureGap: CGFloat = 8
+        /// stat-band/spacing/content/gap
+        public static let spacingContentGap: CGFloat = 8
 
         /// stat-band/spacing/gap
-        public static let spacingGap: CGFloat = 48
-
-        /// stat-band/spacing/padding-y
-        public static let spacingPaddingY: CGFloat = 64
-
-        /// stat-band/spacing/stat/gap
-        public static let spacingStatGap: CGFloat = 24
-
-        /// stat-band/spacing/stat/padding-x
-        public static let spacingStatPaddingX: CGFloat = 16
+        public static let spacingGap: CGFloat = 24
     }
 
     public enum Switch {
