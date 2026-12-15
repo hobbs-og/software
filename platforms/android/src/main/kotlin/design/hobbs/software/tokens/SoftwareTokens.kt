@@ -572,7 +572,7 @@ object SoftwareTokens {
 
     object Chip {
         /** chip/border/radius/default */
-        val borderRadiusDefault = 9999.dp
+        val borderRadiusDefault = 2.dp
 
         /** chip/border/width/default */
         val borderWidthDefault = 1.dp
@@ -580,7 +580,7 @@ object SoftwareTokens {
         /** chip/color/default/background/default */
         val colorDefaultBackgroundDefault: ComposeColor
             @Composable @ReadOnlyComposable
-            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF0D0F16) else ComposeColor(0xFFFFFFFF)
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF161925) else ComposeColor(0xFFF7F7F7)
 
         /** chip/color/default/border/default */
         val colorDefaultBorderDefault = ComposeColor(0xFF6F7078)
@@ -588,7 +588,7 @@ object SoftwareTokens {
         /** chip/color/default/content/default */
         val colorDefaultContentDefault: ComposeColor
             @Composable @ReadOnlyComposable
-            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFFF3F4F4) else ComposeColor(0xFF0D0F16)
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFFC5C6C9) else ComposeColor(0xFF42454E)
 
         /** chip/color/draft/background/default */
         val colorDraftBackgroundDefault: ComposeColor
@@ -669,7 +669,7 @@ object SoftwareTokens {
         val spacingDefaultPaddingX = 8.dp
 
         /** chip/spacing/default/padding-y */
-        val spacingDefaultPaddingY = 2.dp
+        val spacingDefaultPaddingY = 4.dp
 
         /** chip/spacing/groups/gap */
         val spacingGroupsGap = 4.dp
@@ -1241,87 +1241,122 @@ object SoftwareTokens {
     }
 
     object FeatureRow {
-        /** feature-row/color/bullet/background/default */
-        val colorBulletBackgroundDefault = ComposeColor(0xFF254EDB)
-
-        /** feature-row/color/detail/content/default */
-        val colorDetailContentDefault: ComposeColor
+        /** feature-row/border/default */
+        val borderDefault: ComposeColor
             @Composable @ReadOnlyComposable
-            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFFC5C6C9) else ComposeColor(0xFF42454E)
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF42454E) else ComposeColor(0xFFC5C6C9)
 
-        /** feature-row/color/lead/content/default */
-        val colorLeadContentDefault: ComposeColor
+        /** feature-row/border/width/default */
+        val borderWidthDefault = 1.dp
+
+        /** feature-row/color/background/brand */
+        val colorBackgroundBrand = ComposeColor(0xFF254EDB)
+
+        /** feature-row/color/background/default */
+        val colorBackgroundDefault: ComposeColor
             @Composable @ReadOnlyComposable
-            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFFC5C6C9) else ComposeColor(0xFF42454E)
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF0D0F16) else ComposeColor(0xFFFFFFFF)
 
-        /** feature-row/color/meta/content/default */
-        val colorMetaContentDefault: ComposeColor
-            @Composable @ReadOnlyComposable
-            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF8C8F9B) else ComposeColor(0xFF6F7078)
-
-        /** feature-row/color/number/content/default */
-        val colorNumberContentDefault: ComposeColor
+        /** feature-row/color/background/figure/brand */
+        val colorBackgroundFigureBrand: ComposeColor
             @Composable @ReadOnlyComposable
             get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF6690FF) else ComposeColor(0xFF254EDB)
 
-        /** feature-row/color/spec-label/content/default */
-        val colorSpecLabelContentDefault: ComposeColor
+        /** feature-row/color/background/figure/default */
+        val colorBackgroundFigureDefault: ComposeColor
             @Composable @ReadOnlyComposable
-            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF8C8F9B) else ComposeColor(0xFF6F7078)
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF0D0F16) else ComposeColor(0xFFFFFFFF)
 
-        /** feature-row/color/spec/content/default */
-        val colorSpecContentDefault: ComposeColor
+        /** feature-row/color/background/figure/hover */
+        val colorBackgroundFigureHover: ComposeColor
+            @Composable @ReadOnlyComposable
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF161925) else ComposeColor(0xFFF7F7F7)
+
+        /** feature-row/color/background/figure/knockout */
+        val colorBackgroundFigureKnockout: ComposeColor
+            @Composable @ReadOnlyComposable
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF42454E) else ComposeColor(0xFF252525)
+
+        /** feature-row/color/background/figure/secondary */
+        val colorBackgroundFigureSecondary = ComposeColor(0xFF436C8A)
+
+        /** feature-row/color/background/figure/subtle */
+        val colorBackgroundFigureSubtle: ComposeColor
+            @Composable @ReadOnlyComposable
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF161925) else ComposeColor(0xFFF7F7F7)
+
+        /** feature-row/color/background/figure/tertiary */
+        val colorBackgroundFigureTertiary: ComposeColor
+            @Composable @ReadOnlyComposable
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF2C1900) else ComposeColor(0xFFF9EFBB)
+
+        /** feature-row/color/background/hover */
+        val colorBackgroundHover: ComposeColor
+            @Composable @ReadOnlyComposable
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF161925) else ComposeColor(0xFFF7F7F7)
+
+        /** feature-row/color/background/subtle */
+        val colorBackgroundSubtle: ComposeColor
+            @Composable @ReadOnlyComposable
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF161925) else ComposeColor(0xFFF7F7F7)
+
+        /** feature-row/color/border/default */
+        val colorBorderDefault: ComposeColor
+            @Composable @ReadOnlyComposable
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF42454E) else ComposeColor(0xFFC5C6C9)
+
+        /** feature-row/color/content/headline/default */
+        val colorContentHeadlineDefault: ComposeColor
             @Composable @ReadOnlyComposable
             get() = if (isSoftwareDarkTheme()) ComposeColor(0xFFF3F4F4) else ComposeColor(0xFF0D0F16)
 
-        /** feature-row/color/title/content/default */
-        val colorTitleContentDefault: ComposeColor
-            @Composable @ReadOnlyComposable
-            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFFF3F4F4) else ComposeColor(0xFF0D0F16)
-
-        /** feature-row/color/title/content/hover */
-        val colorTitleContentHover: ComposeColor
+        /** feature-row/color/content/headline/hover */
+        val colorContentHeadlineHover: ComposeColor
             @Composable @ReadOnlyComposable
             get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF6690FF) else ComposeColor(0xFF254EDB)
 
-        /** feature-row/spacing/body/gap */
-        val spacingBodyGap = 24.dp
+        /** feature-row/color/content/lead/default */
+        val colorContentLeadDefault: ComposeColor
+            @Composable @ReadOnlyComposable
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFFC5C6C9) else ComposeColor(0xFF42454E)
 
-        /** feature-row/spacing/body/padding-y */
-        val spacingBodyPaddingY = 24.dp
+        /** feature-row/color/content/meta/primary */
+        val colorContentMetaPrimary = ComposeColor(0xFF254EDB)
 
-        /** feature-row/spacing/bullet/offset */
-        val spacingBulletOffset = 2.dp
-
-        /** feature-row/spacing/bullet/width */
-        val spacingBulletWidth = 4.dp
+        /** feature-row/color/content/meta/tags */
+        val colorContentMetaTags: ComposeColor
+            @Composable @ReadOnlyComposable
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFFF3F4F4) else ComposeColor(0xFF0D0F16)
 
         /** feature-row/spacing/content/gap */
         val spacingContentGap = 8.dp
 
-        /** feature-row/spacing/lead/body/padding-y */
-        val spacingLeadBodyPaddingY = 32.dp
+        /** feature-row/spacing/figure/padding-x */
+        val spacingFigurePaddingX = 24.dp
 
-        /** feature-row/spacing/media/padding-y */
-        val spacingMediaPaddingY = 16.dp
+        /** feature-row/spacing/figure/padding-y */
+        val spacingFigurePaddingY = 24.dp
 
-        /** feature-row/spacing/meta/gap-x */
-        val spacingMetaGapX = 24.dp
+        /** feature-row/spacing/gap-x */
+        val spacingGapX = 48.dp
 
-        /** feature-row/spacing/meta/gap-y */
-        val spacingMetaGapY = 4.dp
+        /** feature-row/spacing/gap-y */
+        val spacingGapY = 48.dp
 
-        /** feature-row/spacing/spec/gap */
-        val spacingSpecGap = 8.dp
+        /** feature-row/spacing/headline/gap */
+        val spacingHeadlineGap = 8.dp
 
-        /** feature-row/spacing/spec/item/gap */
-        val spacingSpecItemGap = 8.dp
+        /** feature-row/spacing/meta/gap */
+        val spacingMetaGap = 8.dp
 
-        /** feature-row/spacing/spec/list/gap */
-        val spacingSpecListGap = 2.dp
+        /** feature-row/spacing/meta/padding-top */
+        val spacingMetaPaddingTop = 24.dp
 
-        /** feature-row/spacing/specs/gap-y */
-        val spacingSpecsGapY = 24.dp
+        /** feature-row/spacing/padding-x */
+        val spacingPaddingX = 16.dp
+
+        /** feature-row/spacing/padding-y */
+        val spacingPaddingY = 16.dp
     }
 
     object Field {
@@ -1568,39 +1603,6 @@ object SoftwareTokens {
 
         /** hyperlink/spacing/cta/padding-y */
         val spacingCtaPaddingY = 16.dp
-    }
-
-    object MediaFrame {
-        /** media-frame/border/radius/default */
-        val borderRadiusDefault = 0.dp
-
-        /** media-frame/border/width/default */
-        val borderWidthDefault = 1.dp
-
-        /** media-frame/color/default/background/default */
-        val colorDefaultBackgroundDefault: ComposeColor
-            @Composable @ReadOnlyComposable
-            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF42454E) else ComposeColor(0xFFD9D9D9)
-
-        /** media-frame/color/default/border/default */
-        val colorDefaultBorderDefault: ComposeColor
-            @Composable @ReadOnlyComposable
-            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF42454E) else ComposeColor(0xFFC5C6C9)
-
-        /** media-frame/spacing/gap */
-        val spacingGap = 16.dp
-
-        /** media-frame/spacing/mobile/padding-x */
-        val spacingMobilePaddingX = 8.dp
-
-        /** media-frame/spacing/mobile/padding-y */
-        val spacingMobilePaddingY = 8.dp
-
-        /** media-frame/spacing/padding-x */
-        val spacingPaddingX = 16.dp
-
-        /** media-frame/spacing/padding-y */
-        val spacingPaddingY = 16.dp
     }
 
     object Motion {
@@ -2022,41 +2024,31 @@ object SoftwareTokens {
     }
 
     object StatBand {
-        /** stat-band/border/width/default */
-        val borderWidthDefault = 1.dp
+        /** stat-band/color/headline/default */
+        val colorHeadlineDefault: ComposeColor
+            @Composable @ReadOnlyComposable
+            get() = if (isSoftwareDarkTheme()) ComposeColor(0xFFF3F4F4) else ComposeColor(0xFF0D0F16)
 
-        /** stat-band/color/label/content/default */
-        val colorLabelContentDefault: ComposeColor
+        /** stat-band/color/label/default */
+        val colorLabelDefault: ComposeColor
             @Composable @ReadOnlyComposable
             get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF8C8F9B) else ComposeColor(0xFF6F7078)
 
-        /** stat-band/color/meta/content/default */
-        val colorMetaContentDefault: ComposeColor
+        /** stat-band/color/supporting-text/default */
+        val colorSupportingTextDefault: ComposeColor
             @Composable @ReadOnlyComposable
             get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF8C8F9B) else ComposeColor(0xFF6F7078)
 
-        /** stat-band/color/rule/border/default */
-        val colorRuleBorderDefault = ComposeColor(0xFF6F7078)
-
-        /** stat-band/color/value/content/default */
-        val colorValueContentDefault: ComposeColor
+        /** stat-band/color/value/default */
+        val colorValueDefault: ComposeColor
             @Composable @ReadOnlyComposable
             get() = if (isSoftwareDarkTheme()) ComposeColor(0xFF6690FF) else ComposeColor(0xFF254EDB)
 
-        /** stat-band/spacing/figure/gap */
-        val spacingFigureGap = 8.dp
+        /** stat-band/spacing/content/gap */
+        val spacingContentGap = 8.dp
 
         /** stat-band/spacing/gap */
-        val spacingGap = 48.dp
-
-        /** stat-band/spacing/padding-y */
-        val spacingPaddingY = 64.dp
-
-        /** stat-band/spacing/stat/gap */
-        val spacingStatGap = 24.dp
-
-        /** stat-band/spacing/stat/padding-x */
-        val spacingStatPaddingX = 16.dp
+        val spacingGap = 24.dp
     }
 
     object Switch {
